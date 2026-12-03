@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IIC 学生会工作台</title>
+  <meta http-equiv="refresh" content="0; url=https://iic-union.app.workbuddy.host/?sharecode=Z7WINBPQCA" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #04120f;
+      color: #5eead4;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .box { text-align: center; padding: 24px; }
+    .box h1 { font-size: 22px; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 14px; }
+    .box p { font-size: 14px; opacity: 0.75; line-height: 1.8; }
+    .box a {
+      color: #a5fff1;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(165, 255, 241, 0.4);
+      padding-bottom: 2px;
+    }
+    .spinner {
+      width: 26px; height: 26px;
+      margin: 0 auto 18px;
+      border: 2px solid rgba(94, 234, 212, 0.25);
+      border-top-color: #5eead4;
+      border-radius: 50%;
+      animation: spin 0.9s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="spinner"></div>
+    <h1>IIC 学生会工作台</h1>
+    <p>
+      正在进入正式版（账号登录请使用正式站）…<br />
+      如果没有自动跳转，<a href="https://iic-union.app.workbuddy.host/?sharecode=Z7WINBPQCA">点这里进入 →</a>
+    </p>
+  </div>
+  <script>
+    // 立即跳转（meta refresh 兜底）
+    location.replace('https://iic-union.app.workbuddy.host/?sharecode=Z7WINBPQCA');
+  </script>
+</body>
+</html>
